@@ -1,7 +1,7 @@
 # This is Git's per-user configuration file.
 [user]
-	name = Ryan
-	email = ryanisaacg@users.noreply.github.com
+	name = Ellie
+	email = ellie@ellie-g.com
 [alias]
     pl=pull --ff-only --prune
     pu=push
@@ -50,10 +50,6 @@
 
 [diff]
     colorMoved = default
-[filter "lfs"]
-	required = true
-	clean = git-lfs clean -- %f
-	smudge = git-lfs smudge -- %f
-	process = git-lfs filter-process
 [init]
-	defaultBranch = main
+    defaultBranch = main
+
